@@ -1,0 +1,34 @@
+body{
+    background-color: aliceblue;
+}
+#title1{
+    background-color:green;
+    text-align:center;
+    color:white;
+    padding:15px;
+
+}
+.h2{
+    text-decoration:underline;
+}
+.p{
+    background-color:white;
+    border:2px solid green;
+    padding:10px;
+    margin-bottom:20px;
+    
+
+
+}
+.highlight{
+    background-color:yellow;color:red;
+    font-weight:bold;
+}
+#special-box{
+    background-color:#e0f2e0;
+    border:2px dashed  #4CAF50;
+    padding:20px;
+    margin-bottom:30px;
+    margin-top:30px;
+    transform: skewY(-2deg); 
+}
